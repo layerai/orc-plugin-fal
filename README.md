@@ -106,8 +106,7 @@ The end-to-end tests build the plugin with `-tags orctest`, which adds `127.0.0.
 `localhost` to its hosts and reads the fake's URLs from `config.test_queue_url` and
 `config.test_rest_url`. Release builds have neither.
 
-The plugin needs an orc that reads asset annotations, which no release has yet: until one does,
-build orc from `main`. `go.mod` pins the end-to-end tests' orc to a commit on `main`.
+The plugin needs orc 0.7.0 or later, which reads asset annotations.
 
 ## License
 
